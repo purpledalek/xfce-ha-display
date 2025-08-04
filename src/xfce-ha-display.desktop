@@ -1,0 +1,10 @@
+[Xfce Panel]
+Type=X-XFCE-PanelPlugin
+Encoding=UTF-8
+Name=Home Assistant Display Widget
+Comment=see Home Assistant values in your panel
+Icon=preferences-system-windows
+X-XFCE-Module=xfce-ha-display
+X-XFCE-Internal=false
+X-XFCE-Unique=false
+X-XFCE-API=2.0

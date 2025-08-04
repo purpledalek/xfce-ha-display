@@ -1,0 +1,10 @@
+#!/bin/bash 
+cd src
+gcc -Wall -fPIC `pkg-config --cflags libxfce4panel-2.0` -I/usr/include -c xfce-ha-display.c dialogs.c -w
+gcc xfce-ha-display.o dialogs.o -shared -o libxfce-ha-display.so `pkg-config --libs libxfce4panel-2.0` -L/usr/include -lcjson -lcurl
+sudo cp xfce-ha-display.desktop /usr/share/xfce4/panel/plugins/
+sudo cp libxfce-ha-display.so /usr/lib64/xfce4/panel/plugins/
+xfce4-panel -r
+rm *.so
+rm *.o
+
